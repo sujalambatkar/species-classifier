@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+TrainedModel.keras
+TrainedModel.json
+removed_images/
